@@ -1,11 +1,10 @@
 <script setup>
+import Navbar from './components/Navbar.vue'
 </script>
 
 <template>
-  <h1 class="text-3xl font-bold underline">
-    Hello world!
-  </h1>
+  <Navbar />
+  <div class="p-4">
+    <h1 class="text-3xl">Movies</h1>
+  </div>
 </template>
-
-<style scoped>
-</style>
