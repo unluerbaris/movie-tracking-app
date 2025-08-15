@@ -9,7 +9,10 @@ function onSearch() {
 </script>
 
 <template>
-  <section class="bg-blue-400 text-white py-20 px-6">
+  <section 
+  class="bg-center text-white py-20 px-6"
+  style="background-image: url('https://play-lh.googleusercontent.com/proxy/gyYzLdhikv0LJIXs6YUr3jBoYvz4OmtkN_QTjV4-RPFrWG35RQGDkey3I3ZXWUvns4aI1u_goS3WAe_03vE1pLVI6nyNzpDBi7h9x0g0MDg1VPIhGw=s1920-w1920-h1080');"
+  >
     <div class="mx-auto max-w-7xl">
       <h1 class="text-5xl font-bold mb-1">Welcome.</h1>
       <h3 class="mb-6 text-2xl text-white">
