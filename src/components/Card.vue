@@ -24,7 +24,7 @@
 <template>
   <div>
     <!-- MOVIE POSTER -->
-    <div class="w-40 h-64 m-4 rounded-2xl shadow-lg overflow-hidden cursor-pointer">
+    <div class="w-40 h-64 m-4 rounded-2xl shadow-lg overflow-hidden cursor-pointer hover:scale-105 duration-300">
       <img 
         :src="imageUrl" 
         :alt="title"

@@ -19,7 +19,7 @@
   <div class="p-4">
     <h1 class="text-3xl">Movies</h1>
   </div>
-  <div className="flex flex-wrap ">
+  <div className="flex overflow-x-scroll">
     <Card
       v-for="movie in popularMovies"
       :key="movie.id"
