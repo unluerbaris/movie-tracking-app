@@ -1,11 +1,11 @@
 <script setup>
-import { ref } from 'vue'
+  import { ref } from 'vue'
 
-const query = ref('')
+  const query = ref('')
 
-function onSearch() {
-  console.log('Searching for:', query.value)
-}
+  function onSearch() {
+    console.log('Searching for:', query.value)
+  }
 </script>
 
 <template>
