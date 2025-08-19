@@ -45,10 +45,10 @@
     <Card
       v-for="item in items"
       :key="item.id"
-      :title="item.title"
+      :title="item.title || item.name"
       :score="item.vote_average * 10" 
       :imageUrl="`https://image.tmdb.org/t/p/w500${item.poster_path}`"
-      :releaseDate="item.release_date"
+      :releaseDate="item.release_date || item.first_air_date"
     />
     <Card />
   </div>
